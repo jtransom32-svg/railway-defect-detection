@@ -1,0 +1,8 @@
+# Install torch and torchvision first, using the CUDA-specific command from
+# https://pytorch.org/get-started/locally/ (developed with torch 2.16.0 + CUDA 13.2).
+numpy
+opencv-python
+matplotlib
+scikit-learn
+kagglehub
+pillow
